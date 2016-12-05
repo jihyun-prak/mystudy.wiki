@@ -2,5 +2,5 @@
 
 get : URIEncoding="utf-8" 추가.<br>
 post : request.setCharacterEncoding("UTF-8"); 추가 <br>
-[예시](http://fruitdev.tistory.com/64) <br> <hr color="pink">
+[예시](http://fruitdev.tistory.com/64) <br> <hr>
 
